@@ -1,0 +1,12 @@
+{
+    "apiVersion": 1,
+    "id": "nova.capella-reader",
+    "name": "Capella Reader",
+    "main": "index.js",
+    "extensions": ["tif", "tiff"],
+    "imageTab": "Capella",
+    "parameters": {
+        "python": "auto",
+        "managedDependencies": true
+    }
+}
