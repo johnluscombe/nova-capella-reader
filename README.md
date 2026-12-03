@@ -2,6 +2,7 @@
 
 # Capella Reader
 
+[![CI](https://github.com/johnluscombe/nova-capella-reader/actions/workflows/ci.yml/badge.svg)](https://github.com/johnluscombe/nova-capella-reader/actions/workflows/ci.yml)
 [![Coverage](/../coverage/coverage.svg)](/../coverage/coverage-summary.json)
 
 A separately installed Nova reader for native Capella complex SLC and detected
@@ -65,7 +66,7 @@ The TypeScript SDK remains pinned to its local 0.1.0 archive. Nova's
 See [supported products and limitations](docs/capella.md) and the
 [synthetic examples](examples/data/README.md). These fixtures contain no real
 acquisitions and do not establish complete vendor interoperability.
-Old unreleased scenarios using `nova.capella` should have their images added again.
+Old unreleased workspaces using `nova.capella` should have their images added again.
 
 This is a local repository with no remote or publication configured.
 

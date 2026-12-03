@@ -3,10 +3,10 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import { zipSync } from "fflate";
 import { test, expect } from "../support/fixtures";
-import { chooseFile, clickRibbon, createScenario } from "../support/helpers";
+import { chooseFile, clickRibbon, createWorkspace } from "../support/helpers";
 
 for (const kind of ["GEC", "GEO"]) {
-    test(`Capella ${kind} metadata, coordinates and scenario restore`, async ({
+    test(`Capella ${kind} metadata, coordinates and workspace restore`, async ({
         application,
         profile
     }) => {
@@ -33,7 +33,7 @@ for (const kind of ["GEC", "GEO"]) {
         }
 
         const page = await application.firstWindow();
-        const scenario = await createScenario(application, page, profile);
+        const workspace = await createWorkspace(application, page, profile);
 
         await chooseFile(application, input);
         await clickRibbon(page, "Add Image");
@@ -64,7 +64,7 @@ for (const kind of ["GEC", "GEO"]) {
 
         // Reopen from disk to verify persistence beyond the current widget state.
         await clickRibbon(page, "Close");
-        await chooseFile(application, scenario);
+        await chooseFile(application, workspace);
         await clickRibbon(page, "Open");
 
         await expect(preview).toBeVisible();

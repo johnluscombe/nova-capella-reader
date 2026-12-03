@@ -1,7 +1,7 @@
 import {
     clickRibbon,
     selectRibbonFor,
-    createScenario,
+    createWorkspace,
     chooseFile
 } from "../support/helpers";
 import { test, expect, python } from "../support/fixtures";
@@ -40,7 +40,7 @@ for (const [vendor, extension, generator, writer] of [
         ]);
 
         const page = await application.firstWindow();
-        const scenario = await createScenario(application, page, profile);
+        const workspace = await createWorkspace(application, page, profile);
 
         await chooseFile(application, source);
         await clickRibbon(page, "Add Image");
@@ -115,7 +115,7 @@ for (const [vendor, extension, generator, writer] of [
 
         // Reopen from disk to verify persistence beyond the current widget state.
         await clickRibbon(page, "Close");
-        await chooseFile(application, scenario);
+        await chooseFile(application, workspace);
         await clickRibbon(page, "Open");
 
         await expect(preview).toBeVisible();
