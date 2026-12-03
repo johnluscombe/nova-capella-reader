@@ -14,7 +14,7 @@ supported slant-plane geometry and valid sample spacing; otherwise indices remai
 Native cropping is unavailable because the reader cannot regenerate vendor metadata.
 
 GEC/GEO expose detected source quantities and supported map coordinates without
-inventing complex phase. A visual Save exports the selected display raster; it
+inventing complex phase. A display Export exports the selected display raster; it
 does not create a new native Capella acquisition package.
 
 Examples under `examples/data/capella/` are synthetic, redistributable reader
