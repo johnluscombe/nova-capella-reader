@@ -9,7 +9,7 @@
 
 Open **native Capella SLC, GEC, and GEO TIFF products** in
 [Nova](https://github.com/johnluscombe/nova), with embedded or companion JSON
-metadata interpreted alongside the image. Keep the source quantities and
+metadata shown alongside the image. Keep the source quantities and
 coordinate context visible while you explore.
 
 ![Product opened in Nova with scientific image tools](docs/images/reader.png)
@@ -19,7 +19,7 @@ analysis controls. No Capella acquisition is included.
 
 ## What you can do
 
-- Recognize Capella products from embedded metadata or associated JSON files.
+- Recognize supported Capella products from embedded TIFF metadata.
 - Inspect source values, raw metadata, slices, histograms, and polygon statistics.
 - Apply display scaling and color palettes without changing the source samples.
 
@@ -70,6 +70,7 @@ standalone build without an adjacent SDK checkout.
 
 ## Learn more
 
+- [Developer format guides: file structures and reader parsing](docs/formats/README.md)
 - [Development, testing, coverage, and screenshot regeneration](docs/development.md)
 - [Synthetic example products](examples/data/README.md)
 - [Nova plugin documentation](https://github.com/johnluscombe/nova/blob/main/docs/image-plugins.md)

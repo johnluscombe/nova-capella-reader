@@ -1,5 +1,7 @@
 # Capella imagery
 
+For implementation details, see the [developer parsing guide](formats/capella.md).
+
 Capella Reader is installed separately and uses Nova’s injected scientific
 toolkit and Python service.
 
